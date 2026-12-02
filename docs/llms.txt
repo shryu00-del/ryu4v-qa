@@ -5,3 +5,6 @@
 - [교통사고 접수번호만 있으면 한의원 진료를 받을 수 있나요?](https://qa.ryu4v.com/jabo/acc-01/)
 - [교통사고 당일엔 괜찮았는데 다음 날 아파요. 진료 받아도 되나요?](https://qa.ryu4v.com/jabo/acc-02/)
 - [교통사고 뒤 CT나 MRI를 먼저 찍고 와야 하나요?](https://qa.ryu4v.com/jabo/acc-03/)
+- [교통사고로 입원할 수 있나요? 입원하면 어떻게 지내나요?](https://qa.ryu4v.com/jabo/acc-04/)
+- [교통사고 보험사에 낼 서류는 무엇을 챙겨야 하나요?](https://qa.ryu4v.com/jabo/acc-05/)
+- [교통사고 치료, 정형외과랑 한의원을 같이 다녀도 되나요?](https://qa.ryu4v.com/jabo/acc-06/)
