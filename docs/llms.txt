@@ -8,3 +8,4 @@
 - [교통사고로 입원할 수 있나요? 입원하면 어떻게 지내나요?](https://qa.ryu4v.com/jabo/acc-04/)
 - [교통사고 보험사에 낼 서류는 무엇을 챙겨야 하나요?](https://qa.ryu4v.com/jabo/acc-05/)
 - [교통사고 치료, 정형외과랑 한의원을 같이 다녀도 되나요?](https://qa.ryu4v.com/jabo/acc-06/)
+- [교통사고로 입원하면 식사와 면회는 어떻게 하나요?](https://qa.ryu4v.com/jabo/acc-26/)
