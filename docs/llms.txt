@@ -30,3 +30,7 @@
 - [위내시경은 정상인데 소화불량이 계속되면 어떻게 해야 하나요?](https://qa.ryu4v.com/sohwa/soh-01/)
 - [소화제를 먹어도 답답함이 자꾸 돌아와요. 진료 전에 무엇을 정리해 가면 좋을까요?](https://qa.ryu4v.com/sohwa/soh-02/)
 - [소화가 안 되면서 변비도 있으면 한의원에서는 무엇부터 보나요?](https://qa.ryu4v.com/sohwa/soh-03/)
+- [교통사고 입원 때 1인실이나 2인실을 쓰면 추가 비용이 있나요?](https://qa.ryu4v.com/jabo/acc-20/)
+- [다이어트 한약을 먹고 가슴이 두근거리거나 잠이 안 오면 어떻게 하나요?](https://qa.ryu4v.com/diet/diet-02/)
+- [배가 더부룩하고 뱃살도 고민일 때 다이어트 한약부터 먹어도 되나요?](https://qa.ryu4v.com/diet/diet-03/)
+- [자고 일어났더니 목이 안 돌아가요. 담 결린 건가요? 어떻게 해야 하나요?](https://qa.ryu4v.com/pain/pain-01/)
