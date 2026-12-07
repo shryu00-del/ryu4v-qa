@@ -37,3 +37,4 @@
 - [상대방이 대인 접수를 미뤄요. 교통사고 치료는 어떻게 받나요?](https://qa.ryu4v.com/jabo/acc-27/)
 - [밥만 먹으면 배가 빵빵하게 부풀고 가스가 차요. 왜 그런가요?](https://qa.ryu4v.com/sohwa/soh-04/)
 - [자동차보험으로 치료받을 때 한의원 진료비를 제가 먼저 내야 하나요?](https://qa.ryu4v.com/jabo/acc-28/)
+- [교통사고 8주 넘게 치료받으려면 어떤 서류를 언제 내야 하나요?](https://qa.ryu4v.com/jabo/acc-29/)
