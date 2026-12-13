@@ -43,3 +43,4 @@
 - [다이어트를 시작했더니 변비가 생겼어요. 왜 그런가요?](https://qa.ryu4v.com/diet/diet-04/)
 - [허리를 삐끗했어요. 누워만 있어야 하나요? 찜질은 차갑게, 따뜻하게 중 뭐가 좋나요?](https://qa.ryu4v.com/pain/pain-02/)
 - [교통사고 뒤 다리가 당기고 저려요. MRI를 바로 찍어야 하나요?](https://qa.ryu4v.com/jabo/acc-32/)
+- [밤에 누우면 신물이 올라와요. 무엇부터 바꿔야 하나요?](https://qa.ryu4v.com/sohwa/soh-05/)
