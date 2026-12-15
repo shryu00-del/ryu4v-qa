@@ -48,3 +48,4 @@
 - [교통사고로 부딪힌 곳에 멍이 들고 아파요. 침 치료를 받아도 되나요?](https://qa.ryu4v.com/jabo/acc-34/)
 - [오래 앉아 일하면 목과 어깨가 뭉치고 머리까지 아파요. 왜 그런가요?](https://qa.ryu4v.com/pain/pain-03/)
 - [교통사고 뒤로 잠이 안 오고 차 타기가 무서워요. 왜 그런가요?](https://qa.ryu4v.com/jabo/acc-35/)
+- [교통사고 치료 중에 운동이나 헬스, 사우나를 해도 되나요?](https://qa.ryu4v.com/jabo/acc-36/)
