@@ -49,3 +49,4 @@
 - [오래 앉아 일하면 목과 어깨가 뭉치고 머리까지 아파요. 왜 그런가요?](https://qa.ryu4v.com/pain/pain-03/)
 - [교통사고 뒤로 잠이 안 오고 차 타기가 무서워요. 왜 그런가요?](https://qa.ryu4v.com/jabo/acc-35/)
 - [교통사고 치료 중에 운동이나 헬스, 사우나를 해도 되나요?](https://qa.ryu4v.com/jabo/acc-36/)
+- [다이어트 중에 체중이 2주째 그대로예요. 정체기는 왜 오나요?](https://qa.ryu4v.com/diet/diet-05/)
