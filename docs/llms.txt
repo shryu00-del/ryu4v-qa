@@ -52,3 +52,4 @@
 - [다이어트 중에 체중이 2주째 그대로예요. 정체기는 왜 오나요?](https://qa.ryu4v.com/diet/diet-05/)
 - [교통사고 뒤 보험사 담당자와 통화할 때 무엇을 조심해야 하나요?](https://qa.ryu4v.com/jabo/acc-37/)
 - [교통사고 치료, 덜 아프면 빨리 끝내도 되나요? 언제 마무리하면 좋을까요?](https://qa.ryu4v.com/jabo/acc-38/)
+- [허리가 아파서 스트레칭을 따라 했더니 더 아파요. 계속해도 되나요?](https://qa.ryu4v.com/pain/pain-04/)
