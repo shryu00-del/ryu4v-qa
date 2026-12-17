@@ -57,3 +57,5 @@
 - [일할 땐 소화제를 달고 살고, 쉬는 날엔 편해요. 스트레스 때문인가요?](https://qa.ryu4v.com/sohwa/soh-06/)
 - [교통사고 치료로 침을 맞은 뒤 더 뻐근하고 나른해요. 괜찮은 건가요?](https://qa.ryu4v.com/jabo/acc-40/)
 - [살이 안 빠지는 건 제 의지가 부족해서인가요? 스트레스가 심할 땐 어떻게 하죠?](https://qa.ryu4v.com/diet/diet-06/)
+- [교통사고 뒤 어깨가 아프고 팔을 올리기 힘들어요. 어떻게 해야 하나요?](https://qa.ryu4v.com/jabo/acc-41/)
+- [허리 아플 때 딱딱한 방바닥이 좋나요, 침대가 좋나요?](https://qa.ryu4v.com/pain/pain-05/)
