@@ -55,3 +55,4 @@
 - [허리가 아파서 스트레칭을 따라 했더니 더 아파요. 계속해도 되나요?](https://qa.ryu4v.com/pain/pain-04/)
 - [교통사고 뒤 목 보호대를 받았어요. 계속 차고 있어야 하나요?](https://qa.ryu4v.com/jabo/acc-39/)
 - [일할 땐 소화제를 달고 살고, 쉬는 날엔 편해요. 스트레스 때문인가요?](https://qa.ryu4v.com/sohwa/soh-06/)
+- [교통사고 치료로 침을 맞은 뒤 더 뻐근하고 나른해요. 괜찮은 건가요?](https://qa.ryu4v.com/jabo/acc-40/)
