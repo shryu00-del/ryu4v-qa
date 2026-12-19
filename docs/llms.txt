@@ -64,3 +64,4 @@
 - [교통사고 뒤 목이 아픈데 운전은 언제부터 다시 해도 되나요?](https://qa.ryu4v.com/jabo/acc-43/)
 - [다이어트할 때 운동은 얼마나 해야 하나요? 많이 할수록 잘 빠지나요?](https://qa.ryu4v.com/diet/diet-07/)
 - [어깨가 밤에 더 아프고 팔이 안 올라가요. 오십견인가요?](https://qa.ryu4v.com/pain/pain-06/)
+- [트림이 자꾸 나와요. 빈속에도 나오는데 위장이 안 좋은 건가요?](https://qa.ryu4v.com/sohwa/soh-08/)
