@@ -61,3 +61,6 @@
 - [허리 아플 때 딱딱한 방바닥이 좋나요, 침대가 좋나요?](https://qa.ryu4v.com/pain/pain-05/)
 - [교통사고 뒤 턱이 아프고 입 벌리기가 힘들어요. 한의원에서 치료받을 수 있나요?](https://qa.ryu4v.com/jabo/acc-42/)
 - [밥 먹고 누워서 배 마사지를 하라는데, 식후에 바로 누워도 되나요?](https://qa.ryu4v.com/sohwa/soh-07/)
+- [교통사고 뒤 목이 아픈데 운전은 언제부터 다시 해도 되나요?](https://qa.ryu4v.com/jabo/acc-43/)
+- [다이어트할 때 운동은 얼마나 해야 하나요? 많이 할수록 잘 빠지나요?](https://qa.ryu4v.com/diet/diet-07/)
+- [어깨가 밤에 더 아프고 팔이 안 올라가요. 오십견인가요?](https://qa.ryu4v.com/pain/pain-06/)
