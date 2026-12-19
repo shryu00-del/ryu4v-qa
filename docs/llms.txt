@@ -65,3 +65,5 @@
 - [다이어트할 때 운동은 얼마나 해야 하나요? 많이 할수록 잘 빠지나요?](https://qa.ryu4v.com/diet/diet-07/)
 - [어깨가 밤에 더 아프고 팔이 안 올라가요. 오십견인가요?](https://qa.ryu4v.com/pain/pain-06/)
 - [트림이 자꾸 나와요. 빈속에도 나오는데 위장이 안 좋은 건가요?](https://qa.ryu4v.com/sohwa/soh-08/)
+- [교통사고 때 무릎을 부딪혔어요. 걸을 수 있으면 괜찮은 건가요?](https://qa.ryu4v.com/jabo/acc-44/)
+- [아침에 첫발을 디디면 발뒤꿈치가 찌릿하게 아파요. 족저근막염인가요?](https://qa.ryu4v.com/pain/pain-07/)
