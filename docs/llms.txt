@@ -73,3 +73,5 @@
 - [굶는 다이어트와 요요를 반복하다 담석이 생겼어요. 더 적게 먹어야 하나요?](https://qa.ryu4v.com/diet/diet-08/)
 - [교통사고 뒤 어지러워요. 왜 그렇고, 어디부터 가야 하나요?](https://qa.ryu4v.com/jabo/acc-47/)
 - [허리디스크라는데 꼭 수술해야 하나요? 수술이 필요한 때는 언제인가요?](https://qa.ryu4v.com/pain/pain-08/)
+- [교통사고 때 핸들을 꽉 잡았는데 손목이 아파요. 괜찮은 건가요?](https://qa.ryu4v.com/jabo/acc-48/)
+- [다이어트 중인데 밤만 되면 야식이 당겨요. 어떻게 참나요?](https://qa.ryu4v.com/diet/diet-09/)
