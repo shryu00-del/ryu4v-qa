@@ -77,3 +77,5 @@
 - [다이어트 중인데 밤만 되면 야식이 당겨요. 어떻게 참나요?](https://qa.ryu4v.com/diet/diet-09/)
 - [교통사고 뒤 앉아 있으면 꼬리뼈가 아파요. 왜 그런가요?](https://qa.ryu4v.com/jabo/acc-49/)
 - [변비에 좋다는 차전자피·고구마·푸룬을 많이 먹었더니 오히려 배가 막히고 아파요. 왜 그런가요?](https://qa.ryu4v.com/sohwa/soh-10/)
+- [교통사고 뒤 뒷목과 뒷머리가 같이 아파요. 왜 그런가요?](https://qa.ryu4v.com/jabo/acc-50/)
+- [무릎이 아플 때 집에서는 어떻게 하고, 언제 진료를 받아야 하나요?](https://qa.ryu4v.com/pain/pain-09/)
