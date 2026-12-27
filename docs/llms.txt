@@ -97,3 +97,5 @@
 - [왼쪽 아랫배가 자꾸 아파요. 왜 그런가요?](https://qa.ryu4v.com/sohwa/soh-13/)
 - [출퇴근길에 교통사고가 났어요. 산재와 자동차보험 가운데 무엇으로 치료받나요?](https://qa.ryu4v.com/jabo/acc-59/)
 - [발목을 접질렸어요. 바로 병원에 가야 하나요, 집에서 찜질하면 되나요?](https://qa.ryu4v.com/pain/pain-12/)
+- [상대방이 마디모를 신청하겠대요. 교통사고 치료를 계속 받아도 되나요?](https://qa.ryu4v.com/jabo/acc-60/)
+- [간헐적 단식을 하는데 왜 살이 안 빠지나요? 16시간을 꼭 채워야 하나요?](https://qa.ryu4v.com/diet/diet-13/)
