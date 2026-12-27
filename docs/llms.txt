@@ -96,3 +96,4 @@
 - [교통사고로 일을 쉬었어요. 통원 치료만 받아도 휴업손해를 받을 수 있나요?](https://qa.ryu4v.com/jabo/acc-58/)
 - [왼쪽 아랫배가 자꾸 아파요. 왜 그런가요?](https://qa.ryu4v.com/sohwa/soh-13/)
 - [출퇴근길에 교통사고가 났어요. 산재와 자동차보험 가운데 무엇으로 치료받나요?](https://qa.ryu4v.com/jabo/acc-59/)
+- [발목을 접질렸어요. 바로 병원에 가야 하나요, 집에서 찜질하면 되나요?](https://qa.ryu4v.com/pain/pain-12/)
